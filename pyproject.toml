@@ -3,7 +3,7 @@ name = "inngest-inspector"
 version = "0.1.0"
 description = "CLI for managing and debugging Inngest jobs - list, watch, cancel, filter by status"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 license = "MIT"
 keywords = ["inngest", "cli", "jobs", "workflow", "monitoring", "debugging"]
 classifiers = [
@@ -12,6 +12,7 @@ classifiers = [
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Debuggers",

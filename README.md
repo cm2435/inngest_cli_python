@@ -7,11 +7,16 @@ A Python port of [@steipete/inngest](https://github.com/steipete/inngest).
 ## Installation
 
 ```bash
-# Install with uv
-uv pip install -e .
+# Install from GitHub with uv
+uv add git+https://github.com/cm2435/inngest_cli_python.git
 
 # Or with pip
-pip install -e .
+pip install git+https://github.com/cm2435/inngest_cli_python.git
+
+# For development (local clone)
+git clone https://github.com/cm2435/inngest_cli_python.git
+cd inngest_cli_python
+uv pip install -e .
 ```
 
 ## Configuration
